@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — Initial development release
+## 0.1.0: Initial development release
 
 - Add local PDF text-layer inspection using pypdf.
 - Report missing extracted text and selected Unicode warning signals.
